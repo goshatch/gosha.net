@@ -3,10 +3,10 @@ skills:
     icon: 🧬
   - name: ClojureScript
     icon: 🕸️
-  - name: Ruby
+  - name: Ruby/Rails
     icon: 💎
-  - name: Ruby on Rails
-    icon: 🚂
+  - name: Haskell
+    icon: 🐫
   - name: React
     icon: ⚛️
   - name: TypeScript
@@ -17,7 +17,7 @@ skills:
     icon: 👥
   - name: Mentoring
     icon: 🎯
-  - name: AI Workflows
+  - name: Agentic workflows
     icon: 🤖
   - name: CI/CD
     icon: 🔄
@@ -39,18 +39,25 @@ skills:
     icon: ✍️
 
 projects:
+  - title: Zero-touch ingestion and UI/UX work
+    company: Artificial Labs
+    company_link: https://artificial.io
+    year: 2025-2026
+    description: Zero-touch ingestion of structured insurance data (schedules of values, bordereaux…) at scale, plus complex UI/UX improvement projects across the platform.
+    image: /assets/images/hire/projects/artificial.jpg
+
   - title: Natural language processing & AI tooling
     company: Clausebase
     company_link: https://www.clausebase.com
     year: 2025
-    description: Full-stack Clojure work in the legal tech space on complex problems of multi-language document processing.
+    description: Full-stack Clojure work in the legal tech space on complex problems of multi-language document processing. Acquired by LawVu.
     image: /assets/images/hire/projects/clausebase.jpg
 
   - title: "Parts: a toolkit for IFS practitioners"
     company: A Possible Space
     company_link: https://a.possible.space
-    year: 2024-2025
-    description: A mapping tool built for Internal Family Systems therapists and their clients. Clojure backend, ClojureScript frontend, highly interactive canvas UI, with multiplayer collaboration in the works.
+    year: 2024-
+    description: A mapping tool built for Internal Family Systems therapists and their clients. Clojure backend, ClojureScript frontend, highly interactive canvas UI, with multiplayer collaboration in the works. Bootstrapped and revenue-positive.
     image: /assets/images/hire/projects/parts.jpg
     link: https://parts.ifs.tools
     gh_username: apossiblespace

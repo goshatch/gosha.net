@@ -74,6 +74,7 @@ body {
   margin: 0px;
   .content-container {
     padding: 1vw 4vw 4vw;
+    overflow-x: clip; // 100vw full-bleed sections (hire .projects) include the scrollbar width
     .content {
       margin: 0 auto;
       max-width: 1200px;
