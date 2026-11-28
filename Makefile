@@ -14,7 +14,7 @@ git-meta:
 	@git log -1 --pretty=format:'{ "hash": "%h", "date": "%aI", "subject": "%s", "author": "%aN" }' > _data/git.json
 
 serve:
-	bundle exec jekyll serve --drafts --livereload --incremental
+	bundle exec jekyll serve --drafts --livereload
 
 draft:
 	@mkdir -p _drafts

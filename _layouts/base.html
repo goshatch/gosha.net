@@ -17,7 +17,7 @@
     <div class="content-container">
       <div class="content">
         {% include navigation.html %}
-        <main class="{{ active }} {{ page.slug }} {{ layout.subtype }}">
+        <main class="{{ active }} {{ page.slug }} {{ layout.subtype }}"{% if page.slideshow_enabled %} data-slideshow{% endif %}>
           {{ content | safe }}
         </main>
         <hr />
