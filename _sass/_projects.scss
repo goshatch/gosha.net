@@ -369,3 +369,57 @@ section.gallery {
     grid-template-columns: 1fr;
   }
 }
+
+// Language tabs from exclusive <details name="…">: summaries are lifted into a
+// folder-tab row; a baseline runs under them and the open tab covers it.
+// ponytail: second tab's offset assumes a 7-char first label ("English") in the
+// mono font; change the 7ch if that label changes.
+.lang-tabs {
+  --tab-h: 1.8rem;
+  --tab-pad: 0.6rem;
+  --tab-inset: 1rem;
+  --tab-border: 1px solid var(--color-neutral);
+  position: relative;
+  padding-top: calc(var(--tab-h) + 1.5rem);
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: calc(var(--tab-h) - 1px);
+    left: 0;
+    right: 0;
+    border-top: var(--tab-border);
+  }
+
+  summary {
+    position: absolute;
+    top: 0;
+    left: var(--tab-inset);
+    box-sizing: border-box;
+    height: var(--tab-h);
+    display: flex;
+    align-items: center;
+    padding: 0 var(--tab-pad);
+    border: var(--tab-border);
+    border-bottom: 0;
+    border-radius: 0.3rem 0.3rem 0 0;
+    list-style: none;
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: var(--font-x-small);
+    text-transform: uppercase;
+    color: var(--color-text-subdued);
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+  details + details summary {
+    left: calc(var(--tab-inset) + 7ch + 2 * var(--tab-pad) + 2px + 0.5rem);
+  }
+  details[open] summary {
+    z-index: 1;
+    background-color: var(--color-bg);
+    color: var(--color-text-strong);
+    pointer-events: none; // clicking the open tab would close both
+  }
+}
